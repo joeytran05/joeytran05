@@ -2,8 +2,8 @@
  
 I'm a software engineering student in Ho Chi Minh City, and the founder behind **[AgentBase](https://agentbase.vn/en)**, an AI agent platform for Vietnamese businesses.
  
-<a href="https://agentbase.vn">
-  <img src="./agentbase-hero.png" alt="AgentBase landing page: AI agents for exceptional customer experiences, with an agent answering a customer on Messenger" width="100%">
+<a href="https://agentbase.vn/en">
+  <img src="./agentbase-hero.gif" alt="AgentBase landing page: AI agents for exceptional customer experiences, with a demo of an agent being trained and answering customers on a website, Messenger and Zalo" width="100%">
 </a>
  
 ### What AgentBase does
@@ -17,7 +17,7 @@ Small businesses in Vietnam sell through chat, and a slow reply often means a lo
 - 🛡️ **Stays on brand**: answers within the scope and tone the business sets
  
 [![Try it free](https://img.shields.io/badge/Try_it_free-0D9488?style=for-the-badge)](https://agentbase.vn/auth/signup)
-[![Website](https://img.shields.io/badge/Website-111111?style=for-the-badge)](https://agentbase.vn/en)
+[![Website](https://img.shields.io/badge/Website-111111?style=for-the-badge)](https://agentbase.vn)
 [![Docs](https://img.shields.io/badge/Docs-111111?style=for-the-badge)](https://agentbase.vn/docs/user-guides/quick-start/introduction)
  
 ### Get in touch
