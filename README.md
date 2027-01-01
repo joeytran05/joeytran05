@@ -1,6 +1,6 @@
 ## Hi, I'm Joey 👋
  
-I'm a software engineering student in Ho Chi Minh City, and the founder behind **[AgentBase](https://agentbase.vn/en)**, an AI agent platform for Vietnamese businesses.
+I'm a software engineering student in Ho Chi Minh City, and the founder behind **[AgentBase](https://agentbase.vn)**, an AI agent platform for Vietnamese businesses.
  
 <a href="https://agentbase.vn/en">
   <img src="./agentbase-hero.gif" alt="AgentBase landing page: AI agents for exceptional customer experiences, with a demo of an agent being trained and answering customers on a website, Messenger and Zalo" width="100%">
