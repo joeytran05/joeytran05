@@ -2,8 +2,8 @@
  
 I'm a software engineering student in Ho Chi Minh City, and the founder behind **[AgentBase](https://agentbase.vn/en)**, an AI agent platform for Vietnamese businesses.
  
-<a href="https://agentbase.vn/en">
-  <img src="https://agentbase.vn/og-cover.png" alt="AgentBase: build, train and deploy AI agents for your business" width="100%">
+<a href="https://agentbase.vn">
+  <img src="./agentbase-hero.png" alt="AgentBase landing page: AI agents for exceptional customer experiences, with an agent answering a customer on Messenger" width="100%">
 </a>
  
 ### What AgentBase does
